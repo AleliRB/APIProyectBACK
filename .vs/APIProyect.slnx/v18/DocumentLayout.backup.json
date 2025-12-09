@@ -1,0 +1,1092 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\detallesalidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\detallesalidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\idetallesalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\idetallesalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\detallesalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\detallesalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\categoria\\categoriacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\categoria\\categoriacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\categoria\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\categoria\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\categoria\\actualizarcategoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\categoria\\actualizarcategoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\tipoempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\tipoempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\salidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\salidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\itipoempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\itipoempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\isalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\isalidaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\iproveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\iproveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\service\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\service\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\tipoempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\tipoempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\salida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\salida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\detallesalida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\detallesalida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\usuario\\usuariologindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\usuario\\usuariologindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\usuario\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\usuario\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\usuario\\usuariocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\usuario\\usuariocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\usuario\\actualizarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\usuario\\actualizarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\tipoempleado\\tipoempleadocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\tipoempleado\\tipoempleadocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\tipoempleado\\tipoempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\tipoempleado\\tipoempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\tipoempleado\\actualizartipoempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\tipoempleado\\actualizartipoempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\salida\\salidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\salida\\salidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\salida\\salidacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\salida\\salidacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\salida\\detallesalidacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\salida\\detallesalidacreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\salida\\actualizarsalidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\salida\\actualizarsalidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\proveedor\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\proveedor\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\proveedor\\proveedorcreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\proveedor\\proveedorcreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\proveedor\\actualizarproveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\proveedor\\actualizarproveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\producto\\productocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\producto\\productocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\producto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\producto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\producto\\actualizarproductodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\producto\\actualizarproductodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\empleado\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\empleado\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\empleado\\actualizarempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\empleado\\actualizarempleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\empleado\\empleadocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\empleado\\empleadocreaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\salidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\salidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\tipoempleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\tipoempleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\dtos\\salida\\detallesalidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\dtos\\salida\\detallesalidadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\apiproyect.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\apiproyect.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|c:\\users\\alejandra\\source\\repos\\apiproyect\\apiproyect\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B015AF0-EAA9-F164-108B-D2167FBCFAC9}|APIProyect\\APIProyect.csproj|solutionrelative:apiproyect\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "APIProyect\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Properties\\launchSettings.json",
+              "RelativeToolTip": "APIProyect\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T05:31:27.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\CategoriaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\CategoriaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\CategoriaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\CategoriaService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:13:48.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\EmpleadoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\EmpleadoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\EmpleadoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\EmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T00:27:50.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\UsuarioService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\UsuarioService.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAwwCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:52:39.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:19:15.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetalleSalidaController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\DetalleSalidaController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\DetalleSalidaController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\DetalleSalidaController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\DetalleSalidaController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwFIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:09:08.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAIwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:15:28.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDetalleSalidaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IDetalleSalidaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\IDetalleSalidaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IDetalleSalidaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\IDetalleSalidaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:08:13.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ICategoriaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\ICategoriaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ICategoriaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\ICategoriaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:13:28.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Repositories\\Repository.cs",
+              "RelativeToolTip": "APIProyect\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:45:53.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "APIProyect\\Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:40:30.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetalleSalidaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\DetalleSalidaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\DetalleSalidaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\DetalleSalidaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\DetalleSalidaService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwDYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:08:37.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriaCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\CategoriaCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Categoria\\CategoriaCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\CategoriaCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Categoria\\CategoriaCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:12:28.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\CategoriaDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Categoria\\CategoriaDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\CategoriaDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Categoria\\CategoriaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:11:43.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ActualizarCategoriaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\ActualizarCategoriaDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Categoria\\ActualizarCategoriaDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Categoria\\ActualizarCategoriaDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Categoria\\ActualizarCategoriaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:12:52.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\ProductoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\ProductoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\ProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:09:22.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "APIProyect\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwEUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:31:17.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Program.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Program.cs",
+              "RelativeToolTip": "APIProyect\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:21:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IUsuarioService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:39:40.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TipoEmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\TipoEmpleadoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\TipoEmpleadoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\TipoEmpleadoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\TipoEmpleadoService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowFIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:55:36.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SalidaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\SalidaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\SalidaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\SalidaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\SalidaService.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAawBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:05:35.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProveedorService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\ProveedorService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\ProveedorService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\ProveedorService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\ProveedorService.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAswKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:21:42.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ITipoEmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ITipoEmpleadoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\ITipoEmpleadoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ITipoEmpleadoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\ITipoEmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:54:10.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ISalidaService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ISalidaService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\ISalidaService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\ISalidaService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\ISalidaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:04:40.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProveedorService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IProveedorService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\IProveedorService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IProveedorService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\IProveedorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:21:24.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IProductoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\IProductoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IProductoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\IProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:08:59.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IEmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IEmpleadoService.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Service\\Interfaces\\IEmpleadoService.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Service\\Interfaces\\IEmpleadoService.cs",
+              "RelativeToolTip": "APIProyect\\Service\\Interfaces\\IEmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T00:27:06.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Usuario.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:26:55.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TipoEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\TipoEmpleado.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\TipoEmpleado.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\TipoEmpleado.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\TipoEmpleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:45:12.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Salida.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Salida.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Salida.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Salida.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Salida.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:33:44.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Proveedor.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Proveedor.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:08:23.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Producto.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Producto.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Producto.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Producto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:12:11.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Empleado.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Empleado.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Empleado.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Empleado.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:35:11.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DetalleSalida.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\DetalleSalida.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\DetalleSalida.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\DetalleSalida.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\DetalleSalida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:35:12.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Entities\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Entities\\Categoria.cs",
+              "RelativeToolTip": "APIProyect\\Entities\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:31:10.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UsuarioLoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioLoginDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Usuario\\UsuarioLoginDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioLoginDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Usuario\\UsuarioLoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:49:40.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:41:31.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UsuarioCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Usuario\\UsuarioCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\UsuarioCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Usuario\\UsuarioCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:45:18.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ActualizarUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\ActualizarUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Usuario\\ActualizarUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Usuario\\ActualizarUsuarioDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Usuario\\ActualizarUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:20:18.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TipoEmpleadoCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:51:46.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TipoEmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\TipoEmpleado\\TipoEmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:51:30.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ActualizarTipoEmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\ActualizarTipoEmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\TipoEmpleado\\ActualizarTipoEmpleadoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\TipoEmpleado\\ActualizarTipoEmpleadoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\TipoEmpleado\\ActualizarTipoEmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:52:27.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SalidaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\SalidaDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Salida\\SalidaDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\SalidaDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Salida\\SalidaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:00:44.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SalidaCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\SalidaCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Salida\\SalidaCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\SalidaCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Salida\\SalidaCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:02:34.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DetalleSalidaCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\DetalleSalidaCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Salida\\DetalleSalidaCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\DetalleSalidaCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Salida\\DetalleSalidaCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:03:07.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ActualizarSalidaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\ActualizarSalidaDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Salida\\ActualizarSalidaDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\ActualizarSalidaDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Salida\\ActualizarSalidaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:03:47.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProveedorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ProveedorDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Proveedor\\ProveedorDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ProveedorDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Proveedor\\ProveedorDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:20:18.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProveedorCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ProveedorCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Proveedor\\ProveedorCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ProveedorCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Proveedor\\ProveedorCreacionDTO.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:20:36.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ActualizarProveedorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ActualizarProveedorDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Proveedor\\ActualizarProveedorDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Proveedor\\ActualizarProveedorDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Proveedor\\ActualizarProveedorDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:20:54.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ProductoCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ProductoCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Producto\\ProductoCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ProductoCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Producto\\ProductoCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:53:44.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ProductoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ProductoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Producto\\ProductoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ProductoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Producto\\ProductoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:52:03.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ActualizarProductoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ActualizarProductoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Producto\\ActualizarProductoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Producto\\ActualizarProductoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Producto\\ActualizarProductoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:15:33.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:00:48.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ActualizarEmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\ActualizarEmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Empleado\\ActualizarEmpleadoDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\ActualizarEmpleadoDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Empleado\\ActualizarEmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:08:58.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EmpleadoCreacionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\EmpleadoCreacionDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Empleado\\EmpleadoCreacionDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Empleado\\EmpleadoCreacionDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Empleado\\EmpleadoCreacionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:02:22.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ProveedorController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\ProveedorController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\ProveedorController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\ProveedorController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\ProveedorController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwFoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:22:34.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAqwHEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:16:55.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\ProductoController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAA8wJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:18:13.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SalidaController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\SalidaController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\SalidaController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\SalidaController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\SalidaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:07:09.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TipoEmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\TipoEmpleadoController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\TipoEmpleadoController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\TipoEmpleadoController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\TipoEmpleadoController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAUwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:57:52.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "APIProyect\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "APIProyect\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:21:29.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "APIProyect\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\WeatherForecast.cs",
+              "RelativeToolTip": "APIProyect\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:21:21.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DetalleSalidaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\DetalleSalidaDTO.cs",
+              "RelativeDocumentMoniker": "APIProyect\\DTOs\\Salida\\DetalleSalidaDTO.cs",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\DTOs\\Salida\\DetalleSalidaDTO.cs",
+              "RelativeToolTip": "APIProyect\\DTOs\\Salida\\DetalleSalidaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:01:39.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "APIProyect\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\appsettings.Development.json",
+              "RelativeToolTip": "APIProyect\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T21:23:48.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "APIProyect.http",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\APIProyect.http",
+              "RelativeDocumentMoniker": "APIProyect\\APIProyect.http",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\APIProyect.http",
+              "RelativeToolTip": "APIProyect\\APIProyect.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-06T16:20:37.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\appsettings.json",
+              "RelativeDocumentMoniker": "APIProyect\\appsettings.json",
+              "ToolTip": "C:\\Users\\Alejandra\\source\\repos\\APIProyect\\APIProyect\\appsettings.json",
+              "RelativeToolTip": "APIProyect\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T16:21:18.264Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
